@@ -1,0 +1,331 @@
+/* Import Font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Variabel Warna */
+:root {
+    --bg-color: #000000;
+    --card-bg-color: #1a1a1a;
+    --primary-green: #ccff00;
+    --text-color: #ffffff;
+    --text-muted: #888888;
+    --border-radius: 16px;
+}
+
+/* Reset dan Body Styling Dasar */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 450px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header / Headbar */
+.headbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.headbar .logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.headbar .user-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.headbar .connect-btn {
+    background-color: var(--card-bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-muted);
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.headbar .profile-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--card-bg-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--text-muted);
+}
+
+.headbar .profile-icon img {
+    width: 24px;
+    height: 24px;
+    filter: invert(1);
+}
+
+
+/* Card Styling */
+.card {
+    background-color: var(--primary-green);
+    color: #000;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card h3 {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.card .value {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.card .sub-btn {
+    background-color: rgba(0, 0, 0, 0.1);
+    color: #000;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 80%;
+}
+
+/* Waiting Cards */
+.waiting-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.waiting-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.waiting-card .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.waiting-card .percentage {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.waiting-card .eth-value {
+    font-size: 12px;
+}
+
+/* Bet Section */
+.bet-input-group {
+    display: flex;
+    background-color: var(--card-bg-color);
+    border-radius: var(--border-radius);
+    padding: 8px;
+    align-items: center;
+}
+
+.bet-input-group span {
+    padding: 0 20px;
+    font-weight: 600;
+}
+
+.bet-input-group input {
+    flex-grow: 1;
+    background-color: transparent;
+    border: none;
+    color: var(--text-color);
+    font-size: 18px;
+    text-align: center;
+    font-weight: 600;
+    width: 100%;
+}
+
+.bet-input-group input:focus {
+    outline: none;
+}
+
+.bet-input-group .clear-btn {
+    background-color: var(--text-muted);
+    color: var(--bg-color);
+    border: none;
+    border-radius: 12px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.bet-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--primary-green);
+    color: #000;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Player List / Table */
+.list-container {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: var(--border-radius);
+}
+
+.list-container h2 {
+    margin-top: 0;
+    text-align: center;
+    font-size: 18px;
+}
+
+.list-header, .list-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.list-header {
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.list-row {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 15px;
+    text-align: left;
+}
+.player-info .icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+}
+
+/* ----------- Halaman Profil ----------- */
+.profile-page {
+    position: relative;
+    padding-top: 40px; /* Ruang untuk tombol back */
+}
+
+.back-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 24px;
+}
+
+
+.profile-card {
+    background-color: var(--card-bg-color);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-card .profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+    margin-bottom: 20px;
+    /* Ganti dengan gambar jika ada */
+    /* background-image: url('path/to/your/photo.jpg'); */
+    /* background-size: cover; */
+}
+
+.profile-card h1 {
+    margin: 0 0 5px 0;
+    font-size: 24px;
+}
+
+.profile-card .address {
+    font-size: 12px;
+    color: var(--text-muted);
+    word-break: break-all;
+    margin-bottom: 30px;
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-item .value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.stat-item .label {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.invite-btn {
+     width: 100%;
+    padding: 16px;
+    background-color: var(--primary-green);
+    color: #000;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
